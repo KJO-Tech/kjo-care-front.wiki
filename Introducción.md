@@ -1,18 +1,10 @@
-# 📚 Documentación KJO Mind Care
+# 🧠 KJO Mind Care - Documentación
 
-## General
-- [Introducción al Proyecto](./Introducción)
-- [Arquitectura General](./Arquitectura)
-- [Tecnologías Utilizadas](./Tecnologías)
-- [Casos de Uso](./Casos-de-Uso)
+**KJO Mind Care** es una plataforma de salud mental que combina una app móvil para usuarios y un dashboard web para administradores. Está diseñada para adolescentes y jóvenes que buscan mejorar su bienestar emocional.
 
-## 🖥️ Dashboard Web (kjo-care-front)
-- [Estructura del Proyecto](./Dashboard-Estructura)
-- [Gestión de Usuarios](./Dashboard-Gestion-Usuarios)
-- [Gestión de Blogs](./Dashboard-Blogs)
-- [Estadísticas y Mapas](./Dashboard-Estadísticas)
+Actualmente incluye:
+- App Android (registro emocional, blogs, ayuda)
+- Dashboard Web (gestión, métricas, control de contenido)
+- Backend en Firebase para sincronización y seguridad.
 
-## 📱 App Móvil (kjo-mind-care-app-android)
-- [Estructura de la App](./App-Estructura)
-- [Registro de Estado de Ánimo](./App-Estados-Animo)
-- [Centros de Ayuda y Mapa](./App-Centros-Salud)
+Esta wiki contiene documentación técnica y funcional para ambos proyectos.
